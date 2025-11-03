@@ -1,6 +1,7 @@
 import 'package:api_implementation/logic/user_req/post_req_bloc.dart';
 import 'package:api_implementation/logic/user_req/post_req_event.dart';
 import 'package:api_implementation/logic/user_req/post_req_state.dart';
+import 'package:api_implementation/screen/users_screen.dart';
 import 'package:api_implementation/utils/post_req_status.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -100,6 +101,9 @@ class _UserPostScreenState extends State<UserPostScreen> {
             ),
           ),
         ),
+        floatingActionButton: FloatingActionButton(onPressed: (){
+          Navigator.of(context).push(MaterialPageRoute(builder: (_)=> UsersScreen() ));
+        }, child: Icon(Icons.add),),
       ),
     );
   }
