@@ -1,0 +1,1 @@
+enum PostReqStatus{loading, loaded, failure}
