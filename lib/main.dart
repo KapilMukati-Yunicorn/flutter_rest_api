@@ -1,3 +1,4 @@
+import 'package:api_implementation/screen/image_picker_screen.dart';
 import 'package:api_implementation/screen/product_screen.dart';
 import 'package:api_implementation/screen/user_post_screen.dart';
 import 'package:api_implementation/screen/users_screen.dart';
@@ -18,8 +19,9 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
       // home: ProductScreen(),
-      home: UserPostScreen(),
+      // home: UserPostScreen(),
       // home: UsersScreen(),
+      home: ImagePickerScreen(),
       debugShowCheckedModeBanner: false,
     );
   }

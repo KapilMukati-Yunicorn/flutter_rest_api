@@ -1,0 +1,1 @@
+ enum PickImageStatus {loading, success, failure}
